@@ -14,8 +14,8 @@
     </header>
     <h1>moshVR Privacy Policy</h1>
     <p><em>Last updated: 2026-12-06 (covers 0.1.1 through 0.2.0)</em></p>
-    <p>moshVR is a terminal you run on your own Meta Quest headset. The developer of moshVR does not operate accounts, analytics, or a backend that receives your SSH sessions, passwords, keys, or recordings.</p>
-    <p>This is not a claim that <strong>no</strong> software on the headset processes data. Meta Spatial SDK and Horizon OS may collect or receive technical information under Meta’s terms (including Meta Platform Technologies). The developer does not control that processing.</p>
+    <p>moshVR is a terminal you run on your own Meta Quest or PICO OS 6 headset. The developer of moshVR does not operate accounts, analytics, or a backend that receives your SSH sessions, passwords, keys, or recordings.</p>
+    <p>This is not a claim that <strong>no</strong> software on the headset processes data. On Meta Quest, Meta Spatial SDK and Horizon OS may collect or receive technical information under Meta’s terms (including Meta Platform Technologies). On PICO OS 6, PICO Spatial SDK and PICO OS may collect or receive technical information under PICO’s terms. The developer does not control that processing.</p>
 
     <h2>How to delete data</h2>
     <p>You do not need to contact the developer to delete local data:</p>
@@ -45,15 +45,15 @@
     <p>Default provider: <strong>SiliconFlow</strong>, endpoint <code>https://api.siliconflow.cn/v1</code>, default model <code>FunAudioLLM/SenseVoiceSmall</code> (listed on SiliconFlow’s current STT API docs; not verified here with a live key). Purpose: turn speech into composer text. You still tap Send before that text goes to the SSH host. Tapping <strong>MIC STOP</strong> ends the recording and <strong>does</strong> start the upload.</p>
     <p>Processing for the default endpoint may occur in the People’s Republic of China. Retention and deletion at SiliconFlow follow <a href="https://docs.siliconflow.cn/en/legals/privacy-policy">SiliconFlow’s privacy policy</a>. Qwen and Volcengine are optional providers. Qwen’s preset uses the Beijing endpoint; choose the endpoint matching your account region. Review the chosen provider’s privacy and retention terms before enabling uploads. Keys are stored separately per provider using Android Keystore encryption. Switching providers keeps saved keys but requires a fresh upload consent. Clear each saved key in its provider settings, or clear app data to remove all local settings. A custom HTTPS endpoint is entirely your responsibility. Non-HTTPS speech URLs are rejected.</p>
     <p><strong>Discard vs upload:</strong> If you leave (Activity pause/stop, focus loss, Cancel, or the 20-second cap) <strong>before</strong> tapping STOP, moshVR does not start the transcription POST. If you already tapped STOP, Cancel only stops the local OkHttp Call and coroutine. A request that already left the device may still be processed by the provider. Tapping STOP finishes the take and starts the upload if you have consented.</p>
-    <p><strong>On-headset speech (0.1.2 and later).</strong> With no cloud API key, MIC uses the Quest’s built-in on-device speech recognizer (Android <code>SpeechRecognizer</code>, on-device only). Speech is turned into text on the headset by Horizon OS under Meta’s terms; moshVR does not record, store or upload the audio, and never falls back to a network recognizer. The recognized text goes into the composer and is sent to your SSH host only when you press Enter. If the headset has no on-device recognizer, MIC opens the system keyboard instead.</p>
+    <p><strong>On-headset speech (0.1.2 and later).</strong> With no cloud API key, MIC uses the headset’s built-in on-device speech recognizer (Android <code>SpeechRecognizer</code>, on-device only) when available. Speech is turned into text on the headset by the headset OS (Horizon OS on Quest or PICO OS on PICO) under the platform vendor’s terms; moshVR does not record, store or upload the audio, and never falls back to a network recognizer. The recognized text goes into the composer and is sent to your SSH host only when you press Enter. If the headset has no on-device recognizer, MIC opens the system keyboard instead.</p>
     <p>In 0.1.1, with no key, in-app MIC does not record. Quest keyboard dictation, if you use it, is handled by Horizon OS under Meta’s terms.</p>
 
     <h2>Permissions</h2>
     <ul>
       <li><strong>INTERNET</strong> — SSH/mosh and optional transcription HTTPS calls.</li>
       <li><strong>RECORD_AUDIO</strong> — only while you use the in-app MIC, after you grant it: for a cloud recording when you have added a key, or (0.1.2 and later) so the headset’s on-device recognizer can listen. The terminal works without a microphone.</li>
-      <li><strong>com.oculus.permission.HAND_TRACKING</strong> — optional hand tracking / microgestures in immersive mode.</li>
-      <li><strong>com.oculus.permission.RENDER_MODEL</strong> — optional controller render models.</li>
+      <li><strong>com.oculus.permission.HAND_TRACKING</strong> (Meta Quest build only) — optional hand tracking / microgestures in immersive mode.</li>
+      <li><strong>com.oculus.permission.RENDER_MODEL</strong> (Meta Quest build only) — optional controller render models.</li>
     </ul>
     <p>The app does not use <code>ACCESS_NETWORK_STATE</code> or <code>MODIFY_AUDIO_SETTINGS</code>.</p>
 
