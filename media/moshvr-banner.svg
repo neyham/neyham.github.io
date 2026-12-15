@@ -11,12 +11,12 @@
 <rect width="1280" height="480" rx="20" fill="url(#dots)"/>
 <ellipse cx="1010" cy="228" rx="320" ry="290" fill="url(#glow)"/>
 <path d="M58 62H86" stroke="#88ffac" stroke-width="3"/>
-<text x="100" y="67" fill="#8ba692" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="3">INDEPENDENT SOFTWARE / META QUEST</text>
+<text x="100" y="67" fill="#8ba692" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="3">INDEPENDENT SOFTWARE / META QUEST · PICO OS 6</text>
 <text x="54" y="247" fill="#edf4ea" font-family="Arial,Helvetica,sans-serif" font-size="136" font-weight="700" letter-spacing="-8">mosh<tspan fill="#8affac">VR</tspan></text>
 <text x="61" y="303" fill="#e0eadd" font-family="Arial,Helvetica,sans-serif" font-size="28" letter-spacing="-.4">Native terminal. Spatial workspace.</text>
 <path d="M61 357H581" stroke="#304333"/>
 <g font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="2" fill="#91aa98">
- <text x="61" y="393">MOSH + SSH</text><text x="233" y="393">PASSTHROUGH</text><text x="451" y="393">VOICE INPUT</text>
+ <text x="61" y="393">MOSH + SSH</text><text x="200" y="393">AGENT HUD</text><text x="333" y="393">PASSTHROUGH</text><text x="488" y="393">VOICE INPUT</text>
 </g>
 <g transform="translate(788 86)">
  <path d="M72 28L374 72L331 348L29 304Z" fill="none" stroke="#263e2d" stroke-width="1.5"/>

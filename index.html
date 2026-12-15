@@ -312,7 +312,7 @@
       w.links.forEach(function (l) {
         var a = document.createElement('a');
         a.href = l[1];
-        a.textContent = l[0] + ' ↗';
+        a.textContent = l[0] + (/^https?:\/\//i.test(l[1]) ? ' ↗' : ' →');
         $('sheet-links').appendChild(a);
       });
       if (dlg.showModal) dlg.showModal(); else location.href = w.links[0][1];
